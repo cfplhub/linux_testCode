@@ -1,0 +1,4 @@
+apple:苹果
+banana:香蕉
+peer:梨子
+happy:开心
